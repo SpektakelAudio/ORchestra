@@ -168,11 +168,6 @@ Solution: Ensure note names follow the format: [A-G][#/b]?[0-10]
 Examples: C4, F#5, Db3
 ```
 
-**Problem:** Index out of bounds
-```
-Solution: Verify array indices are within range (0 to array length - 1)
-```
-
 ### Getting Help
 
 - Open an issue on [GitHub](https://github.com/Tronhjem/ORchestra/issues)
